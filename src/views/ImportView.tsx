@@ -18,7 +18,8 @@ function defaultName(fileName: string): string {
     .replace(/\(\d+\)$/, '')
     .replace(/[_]+/g, ' ')
     .replace(/,?\s*Page\s*\d+.*$/i, '')
-    .replace(/\s*Exam Actual Q&As.*$/i, '')
+    .replace(/\s*(?:Exam\s+)+(?:Actual\s+)?Q&As.*$/i, '')
+    .replace(/\s+/g, ' ')
     .trim()
 }
 

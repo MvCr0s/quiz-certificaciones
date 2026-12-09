@@ -139,7 +139,9 @@ export default function QuizView({ id }: { id: string }) {
         <span className="text-emerald-600 dark:text-emerald-400">✓ {score.correct}</span>
         <span className="text-red-600 dark:text-red-400">✗ {score.answered - score.correct}</span>
         <span className="flex-1" />
-        <span>Pregunta #{question.number} del PDF</span>
+        <span>
+          {question.topic ? `Tema ${question.topic} · ` : ''}Pregunta #{question.number} del PDF
+        </span>
       </div>
 
       {/* Enunciado */}

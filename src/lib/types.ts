@@ -6,6 +6,7 @@ export interface Option {
 export interface Question {
   id: string
   number: number
+  topic?: number // solo si el PDF tiene varios temas con numeración propia
   text: string
   options: Option[]
   suggested: string[] // "Suggested Answer"

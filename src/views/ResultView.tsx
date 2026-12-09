@@ -80,7 +80,9 @@ export default function ResultView({ id }: { id: string }) {
             {wrong.map(({ q, a }) => (
               <li key={q.id} className="card p-4 text-sm">
                 <p className="mb-3 leading-relaxed">
-                  <span className="mr-1 text-xs text-slate-400">#{q.number}</span>
+                  <span className="mr-1 text-xs text-slate-400">
+                    {q.topic ? `T${q.topic} ` : ''}#{q.number}
+                  </span>
                   {q.text.replace(/\s*\n\s*/g, ' ')}
                 </p>
                 <p className="mb-1 text-red-700 dark:text-red-400">
